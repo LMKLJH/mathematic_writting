@@ -1,0 +1,9 @@
+|Sp(4,2)| = 720
+rank  total  in_Sigma2  not_in_Sigma2
+   0      1          1             0
+   1    225        225             0
+   2   7350       3750          3600
+   3  37800      37800             0
+   4  20160      20160             0
+Positive additive lengths: 720 61216 3600
+All 65,536 matrices satisfy the two-summand criterion and exact three-summand coverage.
